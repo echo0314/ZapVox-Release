@@ -10,9 +10,11 @@
 
 ## 下载安装
 
-请打开 **[Releases（发行版）](https://gitcode.com/pilidz/ZapVox-Release/releases)**，下载最新 Windows 安装包：
+请打开本仓库 **[Releases（发行版）](https://github.com/echo0314/ZapVox-Release/releases)** 下载最新 Windows 安装包：
 
 - `ZapVox-1.0.7-x64-setup.exe`（Windows 10 / 11，64 位）
+
+国内镜像（GitCode）：[pilidz/ZapVox-Release](https://gitcode.com/pilidz/ZapVox-Release/releases)
 
 双击安装后打开软件。若出现新手引导：按提示登录 / 开通 / 本机激活 → 装推荐能力 → 建一个音色 → 试一句快速配音。
 

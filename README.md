@@ -19,7 +19,7 @@
 更完整的图文说明见仓库内：
 
 - [ZapVox 用户说明书（PDF）](./docs/ZapVox用户说明书.pdf)（推荐）
-- [ZapVox 用户说明书（Markdown）](./docs/ZapVox用户说明书.md)
+- [ZapVox 用户说明书（Markdown，含界面截图）](./docs/ZapVox用户说明书.md)
 
 ---
 

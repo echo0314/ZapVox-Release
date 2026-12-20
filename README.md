@@ -12,7 +12,7 @@
 
 请打开本仓库 **[Releases（发行版）](https://github.com/echo0314/ZapVox-Release/releases)** 下载最新 Windows 安装包：
 
-- `ZapVox-1.0.7-x64-setup.exe`（Windows 10 / 11，64 位）
+- `ZapVox-2.0.0-x64-setup.exe`（Windows 10 / 11，64 位）
 
 国内镜像（GitCode）：[pilidz/ZapVox-Release](https://gitcode.com/pilidz/ZapVox-Release/releases)
 
@@ -224,6 +224,6 @@
 - **不会上传、也不会开源产品源代码**  
 - 如需反馈问题，可在本仓库提 Issue  
 
-当前版本：**v1.0.7**（Windows x64）
+当前版本：**v2.0.0**（Windows x64）
 
 *ZapVox — 本地 AI 声音工作台 · 装模型像装 App*
